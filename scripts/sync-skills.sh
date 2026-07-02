@@ -200,8 +200,7 @@ for source_file in "$ROOT_DIR"/shared/skills/*/SKILL.md; do
   fi
 
   if ! ensure_skill_symlink "$skill_name" \
-    "$ROOT_DIR/opencode/.config/opencode/skills/$skill_name" \
-    "../../../../claude/.claude/skills/$skill_name"; then
+    "$ROOT_DIR/opencode/.config/opencode/skills/$skill_name"; then
     sync_failed=1
   fi
 
