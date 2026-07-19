@@ -1,5 +1,5 @@
 {
-  "lastChangelogVersion": "0.74.1",
+  "lastChangelogVersion": "0.80.10",
   "skills": [
     "~/ai_agent_dotfiles/shared/skills"
   ],
@@ -16,6 +16,6 @@
   ],
   "quietStartup": true,
   "defaultProvider": "openai-codex",
-  "defaultModel": "gpt-5.5",
+  "defaultModel": "gpt-5.6-sol",
   "defaultThinkingLevel": "high"
 }
